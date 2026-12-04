@@ -5,7 +5,7 @@
 
 [README.md]: README.md
 
-For the mini-project, you will develop a video/screencast tutorial with a team of three. The final deliverables for the mini-project will be
+For the mini-project, you will develop a video/screencast tutorial with a team of two-three. The final deliverables for the mini-project will be
 
 1. A project repo with a [README.md] project page.
 2. Code and other materials for someone to follow your video/screencast linked and described in your [README.md].
@@ -24,15 +24,17 @@ Be creative!
 
 Upload your recording to YouTube, link it from your [README.md], and add it to the YouTube playlist given on Canvas. Instructions for contributing to a YouTube playlist are available [here](https://support.google.com/youtube/answer/6109639).
 
-And push the following files in this repository in the this root directory *and* a `.zip` of this repository on Canvas:
+Then, push the following files in this repository in the this root directory *and* a `.zip` of this repository on Canvas:
 
 - Script: [script.md](script.md) or [script.pdf](script.pdf) with your recording script (using either Markdown or a pdf)
-- Recording: [recording.mp4](recording.mp4) with your video recording. We ask that you use H.264 for video and AAC for audio (see https://vimeo.com/help/compression to make it easier to share later). Please use this standard format.
+- Recording: [recording.mp4](recording.mp4) with your video recording. We ask that you use H.264 for video and AAC for audio (see [recommended settings](https://support.google.com/youtube/answer/1722171) to make it easier to share later). Please use this standard format.
 - Slides (if you use them in your recording): [slides.pdf](slides.pdf) and slide sources (e.g., [slides.pptx](slides.pptx) or [slides.key](slides.key)).
 
 **You will not get credit for submissions in other file formats.**
 
 For the other materials that you develop (e.g., example code, script sources, recording sources), please commit them to this repository. All of these materials will be considered as part of your evaluation. Edit the [README.md] to explain your repository organization.
+
+Finally, share your repository with your classmates by making your repository public or adding the read permission for the `classroom50-csci-3155` team.
 
 ## Examples
 
